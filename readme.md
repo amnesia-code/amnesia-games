@@ -6,6 +6,9 @@ ya plusieurs levels inspirés des Backrooms et du dreamcore
 
 Le projet est fourni sous la forme d'un **fichier HTML autonome** : le code du jeu, les styles, le moteur 3D et les bibliothèques nécessaires sont intégrés dans le document.
 
+le code change h24 donc la description du jeu est souvent imprécise !!!! je surexploite Perplexity pour corriger ses bugs
+
+
 ## Sommaire
 
 - [Fonctionnalités](#fonctionnalités)
